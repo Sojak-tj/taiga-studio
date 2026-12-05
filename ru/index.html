@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<!--
+  ТАЙГА — лендинг веб-студии. Демо-шаблон, который можно отдать клиенту как основу.
+  Перед публикацией замени: [1] название студии и логотип, [2] контакты в шапке/CTA/футере,
+  [3] цены и сроки в тарифах, [4] ссылки на кейсы, [5] отзывы (если появятся реальные).
+-->
+<html lang="ru" data-type="service" data-radius="soft">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Тайга — веб-студия: сайты под ключ за 7 дней</title>
+<meta name="description" content="Лендинг, корпоративный сайт или магазин под ключ: дизайн, тексты, вёрстка и запуск. Фиксированная смета, срок 6–10 дней.">
+<meta name="page-type" content="service">
+<meta name="site-kind" content="other">
+<meta property="og:title" content="Тайга — веб-студия: сайты под ключ за 7 дней">
+<meta property="og:description" content="Дизайн, вёрстка и запуск сайта под ключ. Фиксированная смета, срок 6–10 дней.">
+<link rel="stylesheet" href="../assets/landing.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <div class="brand">
+      <i class="mark"></i>Тайга <span>веб-студия</span>
+    </div>
+    <ul>
+      <li><a class="link" href="#services">Что входит</a></li>
+      <li><a class="link" href="#prices">Тарифы</a></li>
+      <li><a class="link" href="#cases">Кейсы</a></li>
+      <li><a class="link" href="#process">Процесс</a></li>
+      <li><a class="link" href="#faq">Вопросы</a></li>
+    </ul>
+    <div style="display:flex;gap:10px;align-items:center">
+      <a class="btn ghost sm" href="../index.html" style="padding:9px 12px">TG</a>
+      <a class="btn sm" href="#cta">Получить смету</a>
+      <button class="burger" id="burger" aria-label="Меню"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="inner">
+      <div class="copy">
+        <p class="eyebrow">Веб-дизайн и разработка</p>
+        <h1>Сайт под ключ<br>за 7 дней</h1>
+        <p class="lead">Лендинг, корпоративный сайт или магазин. Дизайн, тексты, вёрстка и запуск — у одного исполнителя, с фиксированной сметой и сроком в договоре.</p>
+        <div class="actions">
+          <a class="btn accent" href="#cta">Получить смету за 1 день</a>
+          <a class="btn ghost" href="#cases">Смотреть кейсы</a>
+        </div>
+        <div class="facts">
+          <div><span>Срок</span><strong>6–10 дней</strong></div>
+          <div><span>Правки</span><strong>2 недели бесплатно</strong></div>
+          <div><span>Смета</span><strong>Фиксированная</strong></div>
+        </div>
+      </div>
+      <div class="shotwrap">
+        <div class="frame">
+          <div class="chrome"><i></i><i></i><i></i><div class="url">zerna-severa.example.com</div></div>
+          <img src="../assets/images/case-coffee.jpg" alt="Сайт обжарщика кофе: главная страница">
+        </div>
+        <div class="floatcard">
+          <b>Лендинг для обжарки кофе</b>
+          <span>Дизайн, вёрстка, запуск · 6 дней</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint" id="services">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Что входит</p>
+      <h2>От брифа до запуска — в одной работе</h2>
+      <p class="lead">Вы не ищете отдельно дизайнера, верстальщика и «того, кто сделает тексты». За всё отвечает один человек, и он же отвечает на вопросы.</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <div class="ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4.3-4.3"/></svg></div>
+        <span class="n">01</span>
+        <h3>Исследование и бриф</h3>
+        <p>Смотрю нишу и конкурентов, задаю 7 вопросов, фиксирую задачи и ограничения в ТЗ.</p>
+      </article>
+      <article class="card">
+        <div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M9 20h6"/></svg></div>
+        <span class="n">02</span>
+        <h3>Прототип</h3>
+        <p>Структура страниц и первый экран в тексте и блоках. Видите логику сайта до того, как потратите деньги на дизайн.</p>
+      </article>
+      <article class="card">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M4 10h16M10 10v10"/></svg></div>
+        <span class="n">03</span>
+        <h3>Дизайн в Figma</h3>
+        <p>Макеты всех экранов, два варианта главной, мобильная версия. Правки — в макетах, а не в готовом коде.</p>
+      </article>
+      <article class="card">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M9 18l-6-6 6-6"/><path d="M15 6l6 6-6 6"/></svg></div>
+        <span class="n">04</span>
+        <h3>Вёрстка</h3>
+        <p>Адаптив 360–1440, быстрый код без конструкторов, аккуратная анимация и мелочи, которые чувствуются.</p>
+      </article>
+      <article class="card">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h13"/></svg></div>
+        <span class="n">05</span>
+        <h3>Контент</h3>
+        <p>Тексты под задачу страницы, подбор фото, инфографика. Сайт не пустой: смыслы есть на каждом экране.</p>
+      </article>
+      <article class="card">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 19h16"/></svg></div>
+        <span class="n">06</span>
+        <h3>Запуск и поддержка</h3>
+        <p>Домен, SSL, аналитика, счётчик, карта, формы и мессенджеры. Передаю инструкцию и остаюсь на связи.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="prices">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Тарифы</p>
+      <h2>Три формата работ</h2>
+      <p class="lead">Цена зависит от объёма, а не от «сложности вашей идеи». Точная смета — после короткого брифа, и она не меняется в процессе.</p>
+    </div>
+    <div class="plans">
+      <article class="plan">
+        <span class="tag">Лендинг</span>
+        <div class="price">19 900 ₽</div>
+        <div class="term">3–5 дней</div>
+        <ul>
+          <li>Одна страница под одну услугу</li>
+          <li>Дизайн и вёрстка</li>
+          <li>Форма заявки в Telegram или почту</li>
+          <li>Аналитика и домен</li>
+        </ul>
+        <a class="btn ghost" href="#cta">Заказать лендинг</a>
+      </article>
+      <article class="plan best">
+        <span class="tag">Сайт компании</span>
+        <div class="price">45 000 ₽</div>
+        <div class="term">7–10 дней</div>
+        <ul>
+          <li>До 6 страниц: главная, услуги, цены, о нас, контакты</li>
+          <li>Блог или каталог</li>
+          <li>Несколько форм и мессенджеров</li>
+          <li>SEO-основа: заголовки, описания, карта сайта</li>
+        </ul>
+        <a class="btn light" href="#cta">Заказать сайт</a>
+      </article>
+      <article class="plan">
+        <span class="tag">Магазин</span>
+        <div class="price">89 000 ₽</div>
+        <div class="term">12–18 дней</div>
+        <ul>
+          <li>Каталог до 100 товаров</li>
+          <li>Корзина, оплата, доставка</li>
+          <li>Админка: товары, заказы, остатки</li>
+          <li>Инструкция по работе с магазином</li>
+        </ul>
+        <a class="btn ghost" href="#cta">Обсудить магазин</a>
+      </article>
+    </div>
+    <p class="plans-note">Все тарифы включают 2 недели бесплатных правок и перенос на ваш домен. Работаю по договору с закрытым объёмом: предоплата 50%, остаток после сдачи.</p>
+  </div>
+</section>
+
+<section class="section section--tint" id="cases">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Кейсы</p>
+      <h2>Три живых сайта, собранных за один вечер</h2>
+      <p class="lead">Это не макеты из стоковых картинок: ниже — рабочие сайты, которые можно открыть и потрогать. Покажите клиенту вживую — это снимает половину возражений.</p>
+    </div>
+    <div class="cases">
+      <article class="case">
+        <div class="shot"><img src="../assets/images/case-coffee.jpg" alt="Главная страница сайта обжарщика кофе"></div>
+        <div class="body">
+          <span class="kind">Местный бизнес · лендинг</span>
+          <h3>Зёрна Севера</h3>
+          <p>Обжарка кофе: меню сортов, подписка, визит и часы работы.</p>
+          <a class="go" href="../demos/coffee.html">Открыть сайт</a>
+        </div>
+      </article>
+      <article class="case">
+        <div class="shot"><img src="../assets/images/case-dental.jpg" alt="Главная страница сайта стоматологии"></div>
+        <div class="body">
+          <span class="kind">Услуги · корпоративный сайт</span>
+          <h3>Денталь</h3>
+          <p>Стоматология: услуги и цены, этапы приёма, клиника и запись.</p>
+          <a class="go" href="../demos/dental.html">Открыть сайт</a>
+        </div>
+      </article>
+      <article class="case">
+        <div class="shot"><img src="../assets/images/case-saas.jpg" alt="Главная страница сервиса учёта остатков"></div>
+        <div class="body">
+          <span class="kind">Продукт · лендинг SaaS</span>
+          <h3>Склад</h3>
+          <p>Учёт остатков: живой интерфейс с фильтрами, тарифы, демо-режим.</p>
+          <a class="go" href="../demos/saas.html">Открыть сайт</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="process">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Процесс</p>
+      <h2>Понятный план на каждый день</h2>
+      <p class="lead">Вы всегда знаете, что происходит с проектом и что нужно от вас. Никаких «я в процессе» на две недели.</p>
+    </div>
+    <ol class="steps">
+      <li><h3>Бриф</h3><p>7 вопросов в Telegram, ответы — в тот же день.</p><span class="when">день 1</span></li>
+      <li><h3>Прототип</h3><p>Структура и тексты блоков, согласуем за один вечер.</p><span class="when">день 2</span></li>
+      <li><h3>Дизайн</h3><p>Макеты в Figma, два варианта первого экрана.</p><span class="when">дни 3–4</span></li>
+      <li><h3>Вёрстка</h3><p>Сборка, адаптив, формы, аналитика.</p><span class="when">дни 5–6</span></li>
+      <li><h3>Запуск</h3><p>Домен, SSL, проверка, передача и инструкция.</p><span class="when">дни 7–10</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section section--tint" id="stack">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Инструменты</p>
+      <h2>Работаю на том, что вы можете открыть и изменить</h2>
+      <p class="lead">Никаких закрытых конструкторов: макеты лежат в Figma, код — в репозитории, общение — в Telegram. Через полгода вы продолжите без меня.</p>
+    </div>
+    <div class="stack">
+      <span class="chip"><img src="../assets/icons/figma.svg" alt="Figma">Figma — макеты</span>
+      <span class="chip"><img src="../assets/icons/vscode.svg" alt="Visual Studio Code">VS Code — код</span>
+      <span class="chip"><img src="../assets/icons/github.svg" alt="GitHub">GitHub — репозиторий</span>
+      <span class="chip"><img src="../assets/icons/telegram.svg" alt="Telegram">Telegram — связь</span>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Вопросы</p>
+      <h2>Что обычно спрашивают до старта</h2>
+    </div>
+    <div class="faq">
+      <details open><summary>Что нужно от меня?</summary><p>Доступ к домену и почте, ответы на 7 вопросов брифа и — если есть — логотип и фото. Тексты и изображения на старте можно сделать вместе со мной, это входит в работу.</p></details>
+      <details><summary>Работаете без предоплаты?</summary><p>Нет. Предоплата 50% перед стартом, остаток — после того, как сайт собран и работает на вашем домене. Сайт остаётся вашим, даже если работа не началась.</p></details>
+      <details><summary>Сколько правок входит?</summary><p>Две недели бесплатных правок после сдачи — это мелкие и средние изменения. Если нужны новые страницы или функции, это отдельная задача с отдельной сметой.</p></details>
+      <details><summary>А если мне не понравится дизайн?</summary><p>Прототип согласуется до дизайна и до вёрстки. На этапе макетов меняем направление — это дешевле всего. Полный возврат предоплаты, если работу не начали.</p></details>
+      <details><summary>Можно ли дорабатывать сайт позже?</summary><p>Да. Почасово 1 500 ₽ за час или отдельным проектом. Код лежит в вашем GitHub, документация и инструкция передаются на старте.</p></details>
+      <details><summary>Нужен ли сайт, если уже есть соцсети?</summary><p>Часто достаточно лендинга: он закрывает конкретную задачу — заявку, запись, бронирование. Покажу на демо, где форма работает и куда ведёт.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="cta">
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <p class="eyebrow" style="color:#ffb38a">Следующий шаг</p>
+        <h2>Напишите — пришлю смету за один день</h2>
+        <p class="lead">Расскажите в двух предложениях, что за бизнес и какая задача. Отвечу в Telegram, задам 7 вопросов и вернусь с планом и ценой. Без обязательств.</p>
+        <a class="btn light" href="https://t.me/your_username">Написать в Telegram</a>
+      </div>
+      <ul>
+        <li>Смета и срок — в течение 24 часов</li>
+        <li>Бриф из 7 вопросов, 5 минут</li>
+        <li>Работаю по договору, закрытый объём</li>
+        <li>Показываю демо-сайты до старта</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <strong style="color:var(--ink)">Тайга</strong> — веб-студия<br>
+      Дизайн, вёрстка и запуск сайтов под ключ
+    </div>
+    <div class="contacts">
+      <a class="link" href="https://t.me/your_username">Telegram @your_username</a>
+      <a class="link" href="mailto:hello@example.com">hello@example.com</a>
+    </div>
+    <div>© <span id="year">2026</span> Тайга. Работы на этой странице — демо, собранные для примера.</div>
+  </div>
+</footer>
+
+<script src="../assets/landing.js"></script>
+</body>
+</html>

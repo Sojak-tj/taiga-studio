@@ -1,16 +1,16 @@
 <!DOCTYPE html>
 <!--
-  ГЕНЕРАТОР ЛЕНДИНГОВ — собственный продукт.
+  ГЕНЕРАТОР ЛЕНДИНГОВ — собственный продукт студии (таджикская версия).
   Логика: посетитель заполняет форму → получает живой предпросмотр → скачивает HTML.
-  Монетизация: бесплатно — предпросмотр и базовый шаблон; платно (990–1 500 ₽) — выгрузка
-  с доменом, фото и текстами под клиента, установка на хостинг. Оплата — через Telegram.
+  Монетизация: бесплатно — предпросмотр и шаблон; платно — настройка под клиента (тексты, фото,
+  домен, форма заявок, установка). Русская версия: /ru/generator.html
 -->
-<html lang="ru" data-type="software" data-radius="soft">
+<html lang="tg" data-type="software" data-radius="soft">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Генератор лендингов — соберите страницу за 3 минуты</title>
-<meta name="description" content="Онлайн-генератор лендинга: введите название, услуги и контакты — получите готовую страницу в HTML. Скачайте бесплатно или закажите настройку за 990 ₽.">
+<title>Генератори лендинг — лендинги тайёр барои бизнес</title>
+<meta name="description" content="Онлайн-генератори лендинг: номи кор, хизмаҳо ва тамосро ворид кунед — саҳифаи тайёри HTML гиред. Бекор ё бо танзими тайёр барои 300 сӯмӣ.">
 <meta name="page-type" content="software">
 <meta name="site-kind" content="software">
 <link rel="stylesheet" href="assets/landing.css">
@@ -21,10 +21,7 @@
   .panel{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px;position:sticky;top:96px}
   .panel label{display:block;font-size:13px;font-weight:700;color:var(--muted);margin:16px 0 6px;letter-spacing:.02em}
   .panel label:first-child{margin-top:0}
-  .panel input[type=text],.panel input[type=tel],.panel select,.panel textarea{
-    width:100%;padding:11px 13px;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:15px;background:#fff;color:var(--ink);
-    transition:border-color .15s ease,box-shadow .15s ease;
-  }
+  .panel input[type=text],.panel select,.panel textarea{width:100%;padding:11px 13px;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:15px;background:#fff;color:var(--ink);transition:border-color .15s ease,box-shadow .15s ease}
   .panel input:focus,.panel select:focus,.panel textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(194,65,12,.12)}
   .panel textarea{min-height:92px;resize:vertical}
   .swatches{display:flex;gap:8px}
@@ -47,24 +44,21 @@
   .pay .box.best ul{color:rgba(255,255,255,.82)}
   .pay li+li{margin-top:6px}
   .pay .price{font-size:28px;font-weight:800;letter-spacing:-.02em}
-  @media (max-width:900px){
-    .workspace{grid-template-columns:1fr}
-    .panel{position:static}
-    .pay{grid-template-columns:1fr}
-  }
+  @media (max-width:900px){.workspace{grid-template-columns:1fr}.panel{position:static}.pay{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 
 <header class="nav">
   <div class="wrap">
-    <div class="brand"><i class="mark"></i>Генератор <span>лендингов</span></div>
+    <div class="brand"><i class="mark"></i>Генератори лендинг <span>абзори шумо</span></div>
     <ul>
-      <li><a class="link" href="#how">Как это работает</a></li>
-      <li><a class="link" href="#price">Сколько стоит</a></li>
+      <li><a class="link" href="#how">Чӣ тавр кор мекунад</a></li>
+      <li><a class="link" href="#price">Нарх</a></li>
     </ul>
     <div style="display:flex;gap:10px;align-items:center">
-      <a class="btn sm" href="https://t.me/your_username">Написать в Telegram</a>
+      <a class="btn ghost sm" href="ru/generator.html" style="padding:9px 12px">RU</a>
+      <a class="btn sm" href="https://t.me/your_username">Навиред дар Telegram</a>
       <button class="burger" id="burger" aria-label="Меню"><span></span></button>
     </div>
   </div>
@@ -73,51 +67,51 @@
 <section class="gen">
   <div class="wrap">
     <div class="head">
-      <p class="eyebrow">Собственный инструмент</p>
-      <h1>Лендинг за 3 минуты — без дизайнера</h1>
-      <p class="lead">Заполните поля слева: справа появится живая страница. Скачайте готовый HTML бесплатно или закажите настройку, домен и тексты под клиента.</p>
+      <p class="eyebrow">Абзори худӣ</p>
+      <h1>Лендинг дар 3 дақиқа — бе таврохӣ</h1>
+      <p class="lead">Майдонҳоро пур кунед: дар тарафи рост саҳифаи ҳаёӣ пайдо мешавад. HTML-и тайёрро бекор нусха кунед ё бо танзим барои 300 сӯмӣ фармош диҳед.</p>
     </div>
 
     <div class="workspace">
       <div class="panel">
-        <label for="g-name">Название бизнеса</label>
-        <input type="text" id="g-name" value="Студия Тайга" placeholder="Название">
+        <label for="g-name">Номи бизнес</label>
+        <input type="text" id="g-name" value="Студия Тайга" placeholder="Номи бизнес">
 
-        <label for="g-tag">Обещание в одну строку</label>
-        <input type="text" id="g-tag" value="Сайт под ключ за 7 дней" placeholder="Что вы обещаете клиенту">
+        <label for="g-tag">Ваъда дар як сатр</label>
+        <input type="text" id="g-tag" value="Сайти тайёр барои бизнеси шумо" placeholder="Чӣ ваъда медиҳед">
 
-        <label for="g-niche">Ниша</label>
+        <label for="g-niche">Соҳа</label>
         <select id="g-niche">
-          <option value="service">Услуги</option>
-          <option value="place">Кафе / магазин / локальный бизнес</option>
-          <option value="product">Товары</option>
-          <option value="course">Обучение</option>
+          <option value="service">Хизмаҳо</option>
+          <option value="place">Кафе, дӯкон, бизнеси маҳаллӣ</option>
+          <option value="product">Маҳсулот</option>
+          <option value="course">Омӯзиш</option>
         </select>
 
-        <label for="g-list">Что предлагаете (по одному пункту в строке)</label>
-        <textarea id="g-list">Лендинг под ключ за 7 дней
-Корпоративный сайт с контентом
-Магазин с оплатой и доставкой</textarea>
+        <label for="g-list">Чӣ пеш медиҳед (ҳар як сатр — як хизмат)</label>
+        <textarea id="g-list">Лендинг тайёр барои бизнес
+Сайти корпоративӣ бо матн
+Магазини интернетӣ бо пардохт</textarea>
 
-        <label for="g-contact">Контакт для заявок</label>
-        <input type="text" id="g-contact" value="+7 (900) 000-00-00" placeholder="Телефон, Telegram или почта">
+        <label for="g-contact">Тамос барои дархост</label>
+        <input type="text" id="g-contact" value="+992 (00) 000-00-00" placeholder="Телефон, Telegram ё почта">
 
-        <label for="g-city">Город</label>
-        <input type="text" id="g-city" value="Казань" placeholder="Город">
+        <label for="g-city">Шаҳр</label>
+        <input type="text" id="g-city" value="Душанбе" placeholder="Шаҳр">
 
-        <label>Цвет акцента</label>
+        <label>Ранги асосӣ</label>
         <div class="swatches" id="swatches"></div>
 
         <div class="row">
-          <button class="btn" id="g-download">Скачать HTML</button>
-          <button class="btn ghost" id="g-copy">Копировать код</button>
+          <button class="btn" id="g-download">HTML нусха кардан</button>
+          <button class="btn ghost" id="g-copy">Код нусха кардан</button>
         </div>
-        <p class="hint">Скачивается один файл: разметка, стили и тексты внутри. Открывается в любом браузере, загружается на любой хостинг.</p>
+        <p class="hint">Як файл нусха гиред: нишона, услуб ва матн дохили он аст. Дар ҳар як браузер кушода мешавад ва дар ҳар як хостинг бор карда мешавад.</p>
       </div>
 
       <div class="preview">
-        <div class="chrome"><i></i><i></i><i></i><div class="url">ваш-сайт.example.com</div></div>
-        <iframe id="g-frame" title="Предпросмотр лендинга"></iframe>
+        <div class="chrome"><i></i><i></i><i></i><div class="url">sayti-shumo.example.com</div></div>
+        <iframe id="g-frame" title="Пешнимои лендинг"></iframe>
       </div>
     </div>
   </div>
@@ -126,24 +120,24 @@
 <section class="section section--tint" id="how">
   <div class="wrap">
     <div class="head">
-      <p class="eyebrow">Как это работает</p>
-      <h2>Три шага от идеи до готовой страницы</h2>
+      <p class="eyebrow">Чӣ тавр кор мекунад</p>
+      <h2>Се қадам аз идея то саҳифаи тайёр</h2>
     </div>
     <div class="cards">
       <article class="card">
         <div class="ic"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div>
-        <span class="n">01</span><h3>Заполняете поля</h3>
-        <p>Название, обещание, список услуг, контакт и цвет. Ничего больше для первого результата не нужно.</p>
+        <span class="n">01</span><h3>Майдонҳоро пур мекунед</h3>
+        <p>Ном, ваъда, рӯйхати хизмаҳо, тамос ва ранг. Барои натиҷаи аввал чизе бештар лозим нест.</p>
       </article>
       <article class="card">
         <div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M9 20h6"/></svg></div>
-        <span class="n">02</span><h3>Смотрите результат</h3>
-        <p>Предпросмотр пересобирается на лету: видно, как страница будет выглядеть на десктопе и телефоне.</p>
+        <span class="n">02</span><h3>Натиҷаро мебинед</h3>
+        <p>Пешнимо дар ҳақиқат нав месозда шавад: чӣ гуна саҳифа дар компютер ва телефон дида мешавад.</p>
       </article>
       <article class="card">
         <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 19h16"/></svg></div>
-        <span class="n">03</span><h3>Скачиваете или заказываете</h3>
-        <p>HTML — бесплатно, сразу. Домен, фото и тексты под клиента — за 990 ₽, настройка за 1 день.</p>
+        <span class="n">03</span><h3>Нусха мегиред ё фармош медиҳед</h3>
+        <p>HTML — бекор ва дар ҳама ҳолат фавран. Домен, сурат, матн барои клиент — 300 сӯмӣ, як рӯз.</p>
       </article>
     </div>
   </div>
@@ -152,23 +146,23 @@
 <section class="section" id="price">
   <div class="wrap">
     <div class="head">
-      <p class="eyebrow">Сколько стоит</p>
-      <h2>Бесплатный шаблон и платная настройка</h2>
-      <p class="lead">Генератор зарабатывает на настройке: тексты под клиента, фото, домен, форма заявок и установка на хостинг.</p>
+      <p class="eyebrow">Нарх</p>
+      <h2>Қалоб ройгон, танзим пулак</h2>
+      <p class="lead">Даромади асосии генератор — аз танзими шаблон: матн барои клиент, сурат, домен, шакли дархости ва насг кардан дар хостинг.</p>
     </div>
     <div class="pay">
       <div class="box">
-        <h3>Шаблон</h3>
-        <div class="price">0 ₽</div>
-        <p>Готовый HTML-файл с вашими текстами и цветом.</p>
-        <ul><li>Предпросмотр в браузере</li><li>Адаптивная вёрстка</li><li>Скачивание файла</li></ul>
+        <h3>Қалоб</h3>
+        <div class="price">0 сӯмӣ</div>
+        <p>Файли HTML-и тайёр бо матн ва рани шумо.</p>
+        <ul><li>Пешнимо дар браузер</li><li>Вёрсткаи адаптив</li><li>Нусхагирии файл</li></ul>
       </div>
       <div class="box best">
-        <h3>Настройка под клиента</h3>
-        <div class="price">990 ₽</div>
-        <p>Страница под ключ: тексты, фото, домен, форма, установка.</p>
-        <ul><li>Тексты под задачу бизнеса</li><li>Подбор и загрузка фото</li><li>Домен и SSL</li><li>Форма заявок в Telegram</li><li>Срок — 1 день</li></ul>
-        <a class="btn light" href="https://t.me/your_username">Заказать настройку</a>
+        <h3>Танзим барои клиент</h3>
+        <div class="price">300 сӯмӣ</div>
+        <p>Саҳифа бо матн, сурат, домен ва шакли дархости.</p>
+        <ul><li>Матн мувофиқ бизнеси шумо</li><li>Интихоби ва бор кардани сурат</li><li>Домен ва SSL</li><li>Шакли дархости дар Telegram</li><li>Мӯҳлат — як рӯз</li></ul>
+        <a class="btn light" href="https://t.me/your_username">Танзим фармош диҳед</a>
       </div>
     </div>
   </div>
@@ -176,7 +170,7 @@
 
 <footer>
   <div class="wrap">
-    <div><strong style="color:var(--ink)">Генератор лендингов</strong><br>Инструмент Тайги</div>
+    <div><strong style="color:var(--ink)">Генератори лендинг</strong><br>Абзори студияи Тайга</div>
     <div class="contacts">
       <a class="link" href="https://t.me/your_username">Telegram @your_username</a>
       <a class="link" href="mailto:hello@example.com">hello@example.com</a>
