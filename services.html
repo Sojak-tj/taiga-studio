@@ -12,29 +12,6 @@
 <meta name="page-type" content="service">
 <meta name="site-kind" content="other">
 <link rel="stylesheet" href="assets/landing.css">
-<style>
-  .ptable{width:100%;border-collapse:collapse;font-size:15.5px;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}
-  .ptable th{text-align:left;font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);font-weight:800;padding:14px 18px;border-bottom:1px solid var(--line);background:#fbfaf8}
-  .ptable td{padding:14px 18px;border-bottom:1px solid var(--line);vertical-align:top}
-  .ptable tr:last-child td{border-bottom:0}
-  .ptable td.p{font-weight:800;white-space:nowrap;letter-spacing:-.01em}
-  .ptable td.t{color:var(--muted);white-space:nowrap}
-  .ptable td.d{color:var(--muted);font-size:14.5px}
-  .ptable tbody tr:hover{background:#fdfbf9}
-  .gsec{margin-top:56px}
-  .gsec>h3{font-size:1.3rem;margin-bottom:6px}
-  .gsec>p{color:var(--muted);font-size:15px;margin-bottom:18px}
-  .note{background:var(--accent-soft);border:1px solid #f3ddcd;border-radius:14px;padding:20px 22px;font-size:15px;color:#6d3413}
-  .pay-list{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
-  .pay-list div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;font-size:15px}
-  .pay-list b{display:block;margin-bottom:4px}
-  @media (max-width:760px){
-    .ptable{font-size:14px}
-    .ptable th,.ptable td{padding:11px 12px}
-    .pay-list{grid-template-columns:1fr}
-    .ptable .hide-m{display:none}
-  }
-</style>
 </head>
 <body>
 
@@ -46,6 +23,7 @@
       <li><a class="link" href="#sites">Сайтҳо</a></li>
       <li><a class="link" href="#video">Видео</a></li>
       <li><a class="link" href="#tg">Telegram</a></li>
+      <li><a class="link" href="#market">Бозор</a></li>
       <li><a class="link" href="#how">Раванд</a></li>
     </ul>
     <div style="display:flex;gap:10px;align-items:center">
@@ -143,7 +121,23 @@
       </table>
     </div>
 
-    <div class="gsec">
+    <div class="gsec" id="market">
+      <h3>Бозори онлайн</h3>
+      <p>Барои фуруд дар Telegram, Osona ва бозорҳои онлайн — маҳсулоти худро ҳам ба ҷои худа намоед, на танҳо дар як сурат.</p>
+      <table class="ptable">
+        <thead><tr><th>Хизма</th><th>Нарх</th><th class="hide-m">Мӯҳлат</th><th>Дар баробари нарх</th></tr></thead>
+        <tbody>
+          <tr><td><b>Тасвири маҳсулот</b><br>Як сурат барои бозор</td><td class="p">400 сӯмӣ</td><td class="t">1 рӯз</td><td class="d">Заминаи равшан ё тарҳи нав, култарӣ ва тайёрии ба саркаш</td></tr>
+          <tr><td><b>Карточкаи маҳсулот</b><br>Бо тавсиф пурра</td><td class="p">300 сӯмӣ</td><td class="t">1 рӯз</td><td class="d">Ном, тавсиф, хусусиятҳо, нарх ва манбаъ — матне, ки фуруд меорад</td></tr>
+          <tr><td><b>Видеои маҳсулот</b><br>15–30 сония</td><td class="p">800 сӯмӣ</td><td class="t">1–2 рӯз</td><td class="d">Кортики 9:16 барои Telegram ва Reels, бо матн дар экран ва мусиқӣ</td></tr>
+          <tr><td><b>Таҳрири нарх ва таъмино</b></td><td class="p">400 сӯмӣ</td><td class="t">1 рӯз</td><td class="d">Як ҳафта тамдид: нархҳо, ҳолатҳои захира, таҳлили фуруд</td></tr>
+          <tr><td><b>Таҳлили рақобон</b><br>3 бозори онлайн</td><td class="p">600 сӯмӣ</td><td class="t">1 рӯз</td><td class="d">Нарх, сурат, маълумот дар сӯҳбат ва пешниҳоди конкурент — бо аниқии рақам</td></tr>
+          <tr><td><b>Омодсозии як хафтаи бозор</b><br>Толуқ пакет</td><td class="p">1 800 сӯмӣ</td><td class="t">3 рӯз</td><td class="d">5 тасвир, 3 карточкаи маҳсулот, 1 видео ва таҳлили рақобон</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="gsec" id="how">
       <h3>Чӣ тавр кор мекунем</h3>
       <ol class="steps">
         <li><h3>Бриф</h3><p>7 савол дар Telegram, ҷавоб дар ҳамон рӯз.</p><span class="when">рӯзи 1</span></li>
@@ -210,7 +204,13 @@
       <a class="link" href="mailto:hello@example.com">hello@example.com</a>
       <a class="link" href="tel:+992000000000">+992 (00) 000-00-00</a>
     </div>
-    <div>© <span id="year">2026</span> Тайга</div>
+    <div>
+      <a class="link" href="index.html">Сарчашма</a> ·
+      <a class="link" href="video.html">Видео</a> ·
+      <a class="link" href="generator.html">Генератор</a> ·
+      <a class="link" href="ru/index.html">Русӣ</a><br>
+      © <span id="year">2026</span> Тайга
+    </div>
   </div>
 </footer>
 

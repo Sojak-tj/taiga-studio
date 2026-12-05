@@ -163,19 +163,118 @@ footer{padding:44px 0 60px;border-top:1px solid var(--line);margin-top:clamp(56p
 footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 footer .contacts{display:flex;gap:22px;flex-wrap:wrap}
 
+/* ── локальный стиль: таджикский орнамент ───────────────────────────── */
+.ornament{position:relative;height:96px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.ornament::before{content:"";position:absolute;inset:0;background-image:url(ornament.svg);background-size:96px 96px;opacity:.07}
+.ornament::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:linear-gradient(90deg,transparent,var(--line),transparent)}
+.ornament span{position:relative;background:var(--bg);padding:0 22px;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.section--tint .ornament span{background:var(--surface)}
+
+/* ── блок доверия в герое ─────────────────────────────────────────── */
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.chip{display:inline-flex;align-items:center;gap:9px;padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font-size:14.5px;font-weight:600}
+.chip svg{width:16px;height:16px;stroke:var(--accent);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* ── меню услуг на главной ─────────────────────────────────────────── */
+.menucats{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.menucat{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:26px 26px 22px;transition:transform .18s ease,box-shadow .18s ease}
+.menucat:hover{transform:translateY(-2px);box-shadow:0 16px 36px rgba(17,19,22,.09)}
+.menucat h3{font-size:1.15rem;margin-bottom:4px}
+.menucat .lead-sm{font-size:14.5px;color:var(--muted);margin-bottom:16px}
+.menucat ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.menucat li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:11px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.menucat li span:last-child{color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.menucat .more{display:inline-block;margin-top:16px;font-size:15px;font-weight:650;text-decoration:none;color:var(--accent)}
+
+/* ── почему мы ─────────────────────────────────────────────────────── */
+.why{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px}
+.why b{display:block;font-size:1.02rem;margin-bottom:6px}
+.why p{margin:0;font-size:14.8px;color:var(--muted)}
+
+/* ── способы оплаты ────────────────────────────────────────────────── */
+.paygrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.paycard{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px}
+.paycard b{display:block;font-size:1rem;margin-bottom:5px}
+.paycard span{font-size:14.5px;color:var(--muted)}
+
+/* ── видео-блок ────────────────────────────────────────────────────── */
+.videoblock{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);align-items:center}
+.videobox{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#14110f;box-shadow:0 26px 60px rgba(17,19,22,.22)}
+.videobox video{width:100%;display:block}
+.videolist{list-style:none;margin:22px 0 0;padding:0}
+.videolist li{position:relative;padding-left:30px;font-size:16px;color:var(--ink-soft);padding-block:7px}
+.videolist li::before{content:"";position:absolute;left:0;top:15px;width:12px;height:12px;border-radius:3px;background:var(--accent)}
+
+/* ── блок «с чем мы помогаем» ──────────────────────────────────────── */
+.problems{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.problem{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px 24px;display:flex;gap:16px;align-items:flex-start}
+.problem .x{color:var(--accent);font-weight:800;font-size:20px;line-height:1.4}
+.problem b{display:block;font-size:1.02rem;margin-bottom:4px}
+.problem p{margin:0;font-size:14.8px;color:var(--muted)}
+
+/* ── контакты ──────────────────────────────────────────────────────── */
+.contactgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+.contactcard{background:rgba(247,243,238,.06);border:1px solid rgba(247,243,238,.16);border-radius:14px;padding:20px 22px}
+.contactcard b{display:block;font-size:14px;color:#ffb38a;letter-spacing:.06em;text-transform:uppercase;margin-bottom:8px}
+.contactcard a,.contactcard span{color:#f6f5f2;font-size:19px;font-weight:650;text-decoration:none}
+
+/* ── таблица прайса (страница «Хизмаҳо») ──────────────────────────── */
+.gsec{margin-top:56px}
+.gsec>h3{font-size:1.3rem;margin-bottom:6px}
+.gsec>p{color:var(--muted);font-size:15px;margin-bottom:18px}
+.ptable{width:100%;border-collapse:collapse;font-size:15.5px;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.ptable th{text-align:left;font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);font-weight:800;padding:14px 18px;border-bottom:1px solid var(--line);background:#fbfaf8}
+.ptable td{padding:14px 18px;border-bottom:1px solid var(--line);vertical-align:top}
+.ptable tr:last-child td{border-bottom:0}
+.ptable td.p{font-weight:800;white-space:nowrap;letter-spacing:-.01em}
+.ptable td.t{color:var(--muted);white-space:nowrap}
+.ptable td.d{color:var(--muted);font-size:14.5px}
+.ptable tbody tr:hover{background:#fdfbf9}
+.note{background:var(--accent-soft);border:1px solid #f3ddcd;border-radius:14px;padding:20px 22px;font-size:15px;color:#6d3413}
+.pay-list{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.pay-list div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;font-size:15px}
+.pay-list b{display:block;margin-bottom:4px}
+
+@media (max-width:1000px){
+  .menucats,.problems,.videoblock{grid-template-columns:1fr}
+  .paygrid{grid-template-columns:1fr 1fr}
+  .contactgrid{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+  .paygrid{grid-template-columns:1fr}
+  .pay-list{grid-template-columns:1fr}
+  /* прайс-таблица превращается в карточки: текст не режется и не уезжает за экран */
+  .ptable,.ptable tbody,.ptable tr,.ptable td{display:block;width:auto}
+  .ptable thead{display:none}
+  .ptable{font-size:15px}
+  .ptable tr{border-bottom:1px solid var(--line);padding:16px 18px}
+  .ptable tr:last-child{border-bottom:0}
+  .ptable td{padding:0;border:0}
+  .ptable td+td{margin-top:8px}
+  .ptable td.p{font-size:17px;color:var(--accent)}
+  .ptable td.t{display:inline-block;margin-top:6px;padding:3px 10px;border-radius:999px;background:var(--accent-soft);font-size:13.5px;font-weight:700}
+  .ptable td.d{margin-top:8px}
+  .ptable tbody tr:hover{background:#fdfbf9}
+}
+
 @media (max-width:1000px){
   .cards,.plans,.cases{grid-template-columns:1fr 1fr}
   .steps{grid-template-columns:1fr 1fr}
   .faq{grid-template-columns:1fr}
   .cta .box,.cta{grid-template-columns:1fr}
 }
-@media (max-width:760px){
+/* меню шапки сворачивается в бургер — на планшетах список не влезает */
+@media (max-width:1060px){
   .nav ul{display:none}
+  .nav.open ul{display:flex;flex-direction:column;gap:16px;position:absolute;left:0;right:0;top:74px;background:var(--bg);border-bottom:1px solid var(--line);padding:22px clamp(20px,5vw,44px);box-shadow:0 20px 34px rgba(17,19,22,.07)}
+  .nav.open ul a{font-size:18px;font-weight:650}
+  .burger{display:flex}
+}
+@media (max-width:760px){
   .nav .wrap{gap:12px}
   .brand span{display:none}
+  .brand{font-size:17px;min-width:0;overflow:hidden;text-overflow:ellipsis}
   .nav .btn.sm{padding:9px 14px;font-size:14px}
-  .nav.open ul{display:flex;flex-direction:column;gap:16px;position:absolute;left:0;right:0;top:74px;background:var(--bg);border-bottom:1px solid var(--line);padding:22px clamp(20px,5vw,44px)}
-  .burger{display:flex}
   .hero .inner{grid-template-columns:1fr}
   .hero{min-height:auto;padding-block:34px 54px}
   .hero .actions{gap:10px}
